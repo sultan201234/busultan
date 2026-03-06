@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>busultan</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f0f0f;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    width:300px;
+    box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+.card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.card h1{
+    margin:10px 0;
+}
+
+.links a{
+    display:block;
+    margin:10px 0;
+    padding:10px;
+    border-radius:10px;
+    background:#2b2b2b;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.links a:hover{
+    background:#444;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="YOURIMAGE.png">
+
+<h1>busultan</h1>
+
+<p>Welcome to my page</p>
+
+<div class="links">
+<a href="#">Discord</a>
+<a href="#">TikTok</a>
+<a href="#">Instagram</a>
+</div>
+
+</div>
+
+</body>
+</html>
